@@ -1,6 +1,6 @@
-# Commonwork website
+# Ashable
 
-A five-page marketing site for Commonwork (recycled construction materials, Singapore), built from the Figma design with **React + Vite**.
+A five-page marketing site for Ashable (recycled construction materials, Singapore), built from the Figma design with **React + Vite**.
 
 Pages: Home, Buyers, Sellers, Trust & compliance, Government & landfill mining.
 
