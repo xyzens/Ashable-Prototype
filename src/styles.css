@@ -355,7 +355,7 @@ a { color: inherit; }
   :root { --gutter: 24px; }
 
   .nav__inner { flex-wrap: wrap; row-gap: 10px; }
-  .nav__links {
+  flex-wrap: wrap; overflow-x: visible;
     order: 3;
     width: 100%;
     overflow-x: auto;
