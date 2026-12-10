@@ -350,6 +350,23 @@ a { color: inherit; }
 .footer__brand { font-size: 23px; line-height: 28px; letter-spacing: -0.7px; }
 .footer__tag { font: 500 13px/20px var(--sans); color: var(--muted); white-space: pre; }
 
+/* ---------- Impact section (home) ---------- */
+.section.impact > .container { flex-direction: row; align-items: flex-start; gap: 72px; }
+.impact__copy { width: 380px; flex: none; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.impact__data { flex: 1 1 0; min-width: 0; }
+.bar { margin-bottom: 18px; }
+.bar__label { display: flex; justify-content: space-between; gap: 12px; font: 600 13px/19px var(--sans); margin-bottom: 6px; }
+.bar__track { height: 30px; background: var(--sage); border-radius: 4px; overflow: hidden; }
+.bar__fill { height: 100%; border-radius: 4px; }
+.bar__fill--grey { background: var(--line-dark); }
+.bar__fill--green { background: var(--green); }
+.bar__axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin: -4px 0 28px; }
+.impact__row { display: flex; align-items: baseline; gap: 24px; padding: 16px 0; border-top: 1px solid var(--line); }
+.impact__num { width: 170px; flex: none; font-size: 34px; line-height: 40px; letter-spacing: -0.7px; }
+.impact__text { font-size: 15px; line-height: 22px; color: var(--muted); }
+.impact__tags { display: flex; gap: 8px; margin: 18px 0; }
+.impact__tags span { background: var(--sage); border-radius: 4px; padding: 5px 10px; font: 600 12px/18px var(--sans); letter-spacing: 1px; }
+
 /* ---------- Tablet and phone ---------- */
 @media (max-width: 960px) {
   :root { --gutter: 24px; }
@@ -399,6 +416,11 @@ a { color: inherit; }
   .footer__details { flex-direction: column; align-items: flex-start; gap: 4px; }
   .footer__tag { white-space: normal; }
   .btn { white-space: normal; text-align: left; }
+  
+  .section.impact > .container { flex-direction: column; gap: 32px; }
+  .impact__copy { width: 100%; }
+  .impact__row { flex-direction: column; gap: 2px; }
+  .impact__num { width: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
