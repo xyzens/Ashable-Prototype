@@ -8,6 +8,7 @@ export const NAV_LINKS = [
   { to: '/sellers', label: 'Sellers' },
   { to: '/trust', label: 'Trust & compliance' },
   { to: '/government', label: 'Government' },
+  { to: '/tender', label: 'Tender reader' },
 ];
 
 // Per-page document title and the call-to-action shown in the top bar.
@@ -27,6 +28,10 @@ export const PAGE_META = {
   },
   '/trust': {
     title: 'Trust and compliance | Commonwork',
+    cta: { label: 'Request a demo', to: '/buyers', target: 'demo' },
+  },
+  '/tender': {
+    title: 'Tender reader | Ashable',
     cta: { label: 'Request a demo', to: '/buyers', target: 'demo' },
   },
   '/government': {
