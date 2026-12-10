@@ -372,7 +372,9 @@ a { color: inherit; }
   .cards,
   .steps,
   .form__row { flex-direction: column; }
-  .card { min-height: 0 !important; }
+  .card { flex: none; min-height: 0 !important; }
+  .step { flex: none; }
+  .field { flex: none; }
 
   .section,
   .section--wide,
@@ -396,6 +398,7 @@ a { color: inherit; }
 
   .footer__details { flex-direction: column; align-items: flex-start; gap: 4px; }
   .footer__tag { white-space: normal; }
+  .btn { white-space: normal; text-align: left; }
 }
 
 @media (prefers-reduced-motion: reduce) {
