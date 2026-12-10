@@ -426,3 +426,12 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .btn { transition: none; }
 }
+/* ---------- Tender reader ---------- */
+.tender__out { display: flex; flex-direction: column; gap: 16px; }
+.tender__heading { padding-bottom: 6px; }
+.tender__matches { display: flex; flex-direction: column; gap: 10px; }
+.tender__match { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: var(--card); border-radius: 8px; padding: 18px 22px; }
+.tender__match-title { font: 600 15px/22px var(--sans); margin-bottom: 6px; }
+.tender__pill--ok { background: var(--sage); color: var(--green); }
+.tender__pill--no { background: #f1ddcf; color: #8a4b1f; }
+.tender__score { font-size: 34px; line-height: 40px; letter-spacing: -0.7px; color: var(--green); }
