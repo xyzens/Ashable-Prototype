@@ -25,7 +25,11 @@ const METRICS = [
     href: AIS_URL,
   },
 ];
-
+const IMPACT_STATS = [
+  ['536k t', 'of ash reused every year by 2033, instead of buried'],
+  ['4.4%', 'of Singapore’s concrete sand replaced'],
+  ['S$2.4M', 'saved by buyers every year'],
+];
 const STEPS = [
   ['01', 'Find material', 'Share the grading, intended use, site and delivery window.'],
   ['02', 'Get matched', 'Compare suitable lots, current stock and delivered quotes.'],
@@ -130,6 +134,51 @@ export default function Home() {
           </ButtonLink>
         </div>
       </Section>
+            <section className="section section--home impact">
+        <div className="container">
+          <div className="impact__copy">
+            <p className="eyebrow">04 / THE IMPACT</p>
+            <h2 className="serif">A longer life for Semakau</h2>
+            <p className="section__intro">
+              Every tonne of ash we reuse is a tonne that doesn’t take up landfill space. In our
+              base case, Semakau lasts to about 2047 instead of 2035.
+            </p>
+            <div>
+              <ButtonLink to="/government" variant="secondary">
+                See the Semakau research plan
+              </ButtonLink>
+            </div>
+          </div>
+          <div className="impact__data">
+            <div className="bar">
+              <p className="bar__label"><span>Without Ashable</span><span>Full by ~2035</span></p>
+              <div className="bar__track" role="img" aria-label="Semakau full by about 2035 without Ashable">
+                <div className="bar__fill bar__fill--grey" style={{ width: '34.8%' }} />
+              </div>
+            </div>
+            <div className="bar">
+              <p className="bar__label"><span>With Ashable</span><span>Full by ~2047</span></p>
+              <div className="bar__track" role="img" aria-label="Semakau full by about 2047 with Ashable">
+                <div className="bar__fill bar__fill--green" style={{ width: '87%' }} />
+              </div>
+            </div>
+            <p className="bar__axis">
+              <span>2027</span><span>2035</span><span>2040</span><span>2047</span><span>2050</span>
+            </p>
+            {IMPACT_STATS.map(([num, text]) => (
+              <div className="impact__row" key={num}>
+                <p className="serif impact__num">{num}</p>
+                <p className="impact__text">{text}</p>
+              </div>
+            ))}
+            <p className="impact__tags"><span>SDG 9</span><span>SDG 11</span><span>SDG 12</span></p>
+            <p className="note">
+              Base case projection. Assumes NEWSand 20% below sand price and ash treatment of S$18/t
+              or less.
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
